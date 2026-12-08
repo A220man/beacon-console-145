@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "current_feature": "ops-implementation",
+  "features": [
+    {
+      "id": "ops-implementation",
+      "title": "Implement missing ggml ops for Vulkan backend",
+      "status": "done",
+      "acceptance": [
+        "Op implements required ggml function without crashing",
+        "Test suite passes for selected op"
+      ],
+      "implementation": [
+        "src/ggml/vulkan/include/ggml_vulkan_cast.h - op header/descriptor",
+        "src/ggml/vulkan/src/ggml_vulkan_cast.cpp - op implementation"
+      ],
+      "tests": [
+        "tests/cast_op_test.cpp - minimal test for op initialization"
+      ]
+    }
+  ],
+  "notes": "First checkpoint: implement a single missing Vulkan backend op as proof of concept"
+}
